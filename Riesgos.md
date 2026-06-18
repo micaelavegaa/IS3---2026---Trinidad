@@ -148,7 +148,7 @@ La gestión de roles (Spec 03) representa el perímetro de seguridad lógico de 
 ### Tabla de Referencia de Impacto
 | Criterio | Período en el que el proyecto se verá afectado | Valor numérico |
 | :--- | :--- | :--- |
-| Insignificante | Menos de 24 horas (sin afectación de datos) | 1 |
+| Insignificante | Menos de 24 horas (sin afectación de datos) | 1 |        
 | Marginal | De 1 a 3 días (afectación visual menor) | 2 |
 | Medio | De 3 a 7 días (re-trabajo en módulos aislados) | 3 |
 | Crítico | Más de 1 semana (corrupción parcial de base de datos) | 4 |
